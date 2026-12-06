@@ -58,6 +58,7 @@ nav { display:flex; align-items:center; justify-content:space-between; padding:2
 .card .big { text-align:center; }
 .card .big b { display:block; font-size:clamp(56px,7vw,92px); font-weight:500; letter-spacing:-0.05em; line-height:1; }
 .card .big span { display:block; margin-top:10px; color:var(--muted); font-size:14px; }
+.card .next { font-size:clamp(32px,4vw,52px); font-weight:500; letter-spacing:-0.035em; color:var(--soft); }
 .card .num { position:absolute; top:14px; left:16px; font-size:13px; color:var(--muted); }
 .card .panel.dark .num { color:rgba(255,255,255,.7); }
 .card .meta { display:flex; justify-content:space-between; gap:16px; padding:14px 2px 0; }
@@ -143,50 +144,46 @@ footer a { text-decoration:none; color:var(--text); }
     </a><a class="card" href="#line-robot">
       <div class="panel"><span class="num">02</span><div class="big"><b>4 / 4</b><span>competition courses</span></div></div>
       <div class="meta"><div><h3>Autonomous Line-Following Robot</h3><p>ESP32 robot that tracks a line through gaps and 90° corners.</p></div><div class="when">Oct 2026</div></div>
-    </a><a class="card" href="#drone">
-      <div class="panel"><span class="num">03</span><div class="big"><b>&lt; 30 s</b><span>target payload swap</span></div></div>
-      <div class="meta"><div><h3>Modular Payload Drone</h3><p>One drone, swappable camera, light, and sensor modules.</p></div><div class="when">Ongoing</div></div>
     </a><a class="card" href="#claw">
-      <div class="panel"><span class="num">04</span><div class="big"><b>13 / 16</b><span>objects picked up</span></div></div>
-      <div class="meta"><div><h3>Autonomous Grabbing Claw</h3><p>Claw that senses the ground, grabs on its own, and releases at the drop zone.</p></div><div class="when">Dec 2025</div></div>
+      <div class="panel"><span class="num">03</span><img src="images/claw-card.jpg" alt=""></div>
+      <div class="meta"><div><h3>Autonomous Grabbing Claw</h3><p>Claw that senses the ground, grabs on its own, and releases at the drop zone.</p></div><div class="when">Feb 2026</div></div>
     </a><a class="card" href="#attitude">
-      <div class="panel"><span class="num">05</span><div class="big"><b>1.5 s</b><span>settling time, down from 7.8 s</span></div></div>
+      <div class="panel"><span class="num">04</span><div class="big"><b>1.5 s</b><span>settling time, down from 7.8 s</span></div></div>
       <div class="meta"><div><h3>Single-Axis Attitude Control Simulation</h3><p>PID control and sensor fusion for a satellite&#x27;s orientation.</p></div><div class="when">Aug 2026</div></div>
     </a><a class="card" href="#ev-brakes">
-      <div class="panel"><span class="num">06</span><img src="images/electric-vehicle-build.png" alt=""></div>
+      <div class="panel"><span class="num">05</span><img src="images/electric-vehicle-build.png" alt=""></div>
       <div class="meta"><div><h3>Electric Vehicle Braking System</h3><p>Brakes for a 20-student competition EV.</p></div><div class="when">Jun 2024</div></div>
-    </a>
+    </a><div class="card"><div class="panel"><div class="next">Up next</div></div>
+      <div class="meta"><div><h3>Modular Payload Drone</h3><p>IGEN 230 team project, in the concept stage. One drone with swappable camera, light, and sensor modules.</p></div><div class="when">In progress</div></div>
+    </div>
   </section>
 
   <section class="details">
     <section class="proj" id="ground-station">
     <aside class="spec"><div class="n">01</div><h2>Satellite Ground Station &amp; Pass Predictor</h2><div class="k">Personal project · Jul 2026 – present</div><dl><div><dt>Peak SNR</dt><dd>14.8 dB</dd></div><div><dt>Downlink</dt><dd>137.9 MHz</dd></div><div><dt>Predicted Doppler</dt><dd>±3.1 kHz</dd></div></dl><div class="lk"><a href="https://pass-predictor.streamlit.app">Live pass predictor ↗</a><a href="https://github.com/nickbeattie20/pass-predictor">Code ↗</a></div></aside>
     <div class="body"><div class="media three">
-      <img src="images/meteor-2026-11-01.jpg" alt="Weather satellite image of the Pacific Northwest, decoded from a Meteor-M2 4 pass">
+      <img src="images/meteor-2026-11-21-ir.jpg" style="object-position:12% 50%" alt="Infrared satellite image of a spiral storm off the Pacific Northwest coast, decoded from a Meteor-M2 3 pass">
       <img src="images/satdump-viewer.jpg" alt="SatDump screenshot showing SNR and waterfall">
       <img src="images/antenna-setup.jpg" alt="V-dipole antenna setup">
     </div>
-    <p class="cap">Meteor-M2 4 pass over the Pacific Northwest, Nov 1, 2026, received and decoded with my station.</p><p>A ground station for weather satellites: an RTL-SDR V3 and a V-dipole antenna on a mount I designed and printed. Meteor-M satellites transmit images at 137.9 MHz as they pass overhead, and SatDump turns the recording into pictures like this one, taken from about 830 km up.</p><p>Catching a pass means knowing exactly when the satellite will be overhead, so I wrote a predictor that works that out from orbital data, along with the Doppler shift and expected signal strength. It runs as a live web app, and a GitHub Action updates the orbital data every night.</p></div>
+    <p class="cap">Infrared image of a storm off the Pacific Northwest, from a Meteor-M2 3 pass on Nov 21, 2026, received and decoded with my station.</p><p>A ground station for weather satellites: an RTL-SDR V3 and a V-dipole antenna on a mount I designed and printed. Meteor-M satellites transmit images at 137.9 MHz as they pass overhead, and SatDump turns the recording into pictures like this one, taken from about 830 km up.</p><p>Catching a pass means knowing exactly when the satellite will be overhead, so I wrote a predictor that works that out from orbital data, along with the Doppler shift and expected signal strength. It runs as a live web app, and a GitHub Action updates the orbital data every night.</p></div>
   </section><section class="proj" id="line-robot">
     <aside class="spec"><div class="n">02</div><h2>Autonomous Line-Following Robot</h2><div class="k">IGEN 230 · Individual · Sept – Oct 2026</div><dl><div><dt>Competition courses</dt><dd>4 / 4</dd></div><div><dt>Lost-line recovery</dt><dd>~0.2 s</dd></div><div><dt>Built</dt><dd>Solo</dd></div></dl></aside>
     <div class="body"><figure class="media one"><video src="videos/line-robot-course1.mp4" poster="images/line-robot-poster.jpg" width="960" height="900" autoplay muted loop playsinline preload="metadata" aria-label="The robot following a curved black line on course 1"></video></figure><p class="cap">Course 1.</p><p>My first IGEN 230 project, built on my own: an ESP32 robot that follows a line using QRD1114 reflectance sensors. Most of the tuning went into the steering loop, so it could handle gaps in the line and 90° corners.</p><p>Next up: an ultrasonic sensor to find a target at the end of the line, and an arm to strike it.</p></div>
-  </section><section class="proj" id="drone">
-    <aside class="spec"><div class="n">03</div><h2>Modular Payload Drone</h2><div class="k">IGEN 230 · Team · In progress · Nov 2026 – present</div><dl><div><dt>Payload swap</dt><dd>&lt; 30 s</dd></div><div><dt>Mass</dt><dd>&lt; 250 g</dd></div><div><dt>Budget</dt><dd>$200</dd></div></dl></aside>
-    <div class="body"><p>Our IGEN 230 team project, just getting started. The idea is one drone with a standard payload mount, carrying both the mechanical connection and power/data, so a camera, light, or sensor module can be swapped in the field without tools.</p></div>
   </section><section class="proj" id="claw">
-    <aside class="spec"><div class="n">04</div><h2>Autonomous Grabbing Claw</h2><div class="k">APSC 101 · Team of 6 · Sept – Dec 2025</div><dl><div><dt>Objects picked up</dt><dd>13 / 16</dd></div><div><dt>Final challenge</dt><dd>Top 3 of 25+</dd></div><div><dt>Team</dt><dd>6</dd></div></dl></aside>
-    <div class="body"><div class="media pair"><video src="videos/claw-demo.mp4" poster="images/claw-poster.jpg" width="720" height="900" autoplay muted loop playsinline preload="metadata" aria-label="The claw being lowered onto objects on a table, picking them up and releasing them"></video><img src="images/claw-drawing.png" alt="Dimensioned drawing of the full claw assembly"></div><p class="cap">Right: full assembly drawing, drawn by teammates.</p><p>First-year design challenge, in a team of six. You lower the claw by hand; once the ultrasonic sensor reads that it&#x27;s close enough to the ground, a servo closes it on its own, and it only lets go at the drop zone.</p><p>I wrote most of the Arduino code and laid out the electronics and sensors.</p></div>
+    <aside class="spec"><div class="n">03</div><h2>Autonomous Grabbing Claw</h2><div class="k">APSC 101 · Team of 5 · Sept 2025 – Feb 2026</div><dl><div><dt>Objects picked up</dt><dd>13 / 16</dd></div><div><dt>Final challenge</dt><dd>Top 3 of 25+</dd></div><div><dt>Team</dt><dd>5</dd></div></dl></aside>
+    <div class="body"><div class="media pair"><video src="videos/claw-demo.mp4" poster="images/claw-poster.jpg" width="720" height="900" autoplay muted loop playsinline preload="metadata" aria-label="The claw being lowered onto objects on a table, picking them up and releasing them"></video><img src="images/claw-drawing.png" alt="Dimensioned drawing of the full claw assembly"></div><p class="cap">Right: full assembly drawing, drawn by teammates.</p><p>First-year design challenge, in a team of five. You lower the claw by hand; once the ultrasonic sensor reads that it&#x27;s close enough to the ground, a servo closes it on its own, and it only lets go at the drop zone.</p><p>I wrote most of the Arduino code and laid out the electronics and sensors.</p></div>
   </section><section class="proj" id="attitude">
-    <aside class="spec"><div class="n">05</div><h2>Single-Axis Attitude Control Simulation</h2><div class="k">Personal project · Jul – Aug 2026</div><dl><div><dt>Settling time</dt><dd>7.8 → 1.5 s</dd></div><div><dt>Overshoot</dt><dd>36 → 3%</dd></div><div><dt>Estimate error</dt><dd>−87%</dd></div></dl></aside>
+    <aside class="spec"><div class="n">04</div><h2>Single-Axis Attitude Control Simulation</h2><div class="k">Personal project · Jul – Aug 2026</div><dl><div><dt>Settling time</dt><dd>7.8 → 1.5 s</dd></div><div><dt>Overshoot</dt><dd>36 → 3%</dd></div><div><dt>Estimate error</dt><dd>−87%</dd></div></dl></aside>
     <div class="body"><figure class="media one"><img src="images/adcs-response.jpg" alt="Plots of true, measured and filtered angle, control error, and filter estimate error over time"></figure><p>A single-axis model of how a satellite holds its orientation: a PID controller, a noisy simulated sensor, and a complementary filter to clean up the measurement. The first set of gains overshot badly, so I retuned them for critical damping (ζ = 1).</p></div>
   </section><section class="proj" id="ev-brakes">
-    <aside class="spec"><div class="n">06</div><h2>Electric Vehicle Braking System</h2><div class="k">UW EV Challenge · High school team · Jan – Jun 2024</div><dl><div><dt>Finish</dt><dd>Top 10 of 20</dd></div><div><dt>Mechanical failures</dt><dd>0</dd></div><div><dt>Team</dt><dd>20</dd></div></dl></aside>
+    <aside class="spec"><div class="n">05</div><h2>Electric Vehicle Braking System</h2><div class="k">UW EV Challenge · High school team · Jan – Jun 2024</div><dl><div><dt>Finish</dt><dd>Top 10 of 20</dd></div><div><dt>Mechanical failures</dt><dd>0</dd></div><div><dt>Team</dt><dd>20</dd></div></dl></aside>
     <div class="body"><div class="media two"><img src="images/electric-vehicle-build.png" alt="The finished electric vehicle, number 225, driving on a wet road"><img src="images/electric-vehicle-build-frame.png" alt="The vehicle frame and wheels on a workbench during the build"></div><p>A high school team build for the University of Waterloo EV Challenge. I was responsible for the brakes, which I worked out through testing and iteration rather than CAD.</p></div>
   </section>
   </section>
 
   <footer>
-    <span>Nick Beattie · Vancouver, BC · Updated November 2026</span>
+    <span>Nick Beattie · Vancouver, BC · Updated December 2026</span>
     <span><a href="mailto:nickbeattie20@gmail.com">nickbeattie20@gmail.com</a></span>
   </footer>
 </div>
