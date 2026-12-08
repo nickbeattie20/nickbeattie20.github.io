@@ -143,7 +143,7 @@ footer a { text-decoration:none; color:var(--text); }
 
   <section class="cards" id="work">
     <a class="card" href="#ground-station">
-      <div class="panel"><img src="images/antenna-setup.jpg" alt="" style="object-position:50% 45%"></div>
+      <div class="panel"><img src="images/ground-station-testing.jpg" alt=""></div>
       <div class="meta"><div><h3>Satellite Ground Station &amp; Pass Predictor</h3><p>Receiving and decoding live weather satellite images.</p></div><div class="when">Ongoing</div></div>
     </a><a class="card" href="#line-robot">
       <div class="panel"><span class="num">02</span><div class="big"><b>4 / 4</b><span>competition courses</span></div></div>
@@ -168,9 +168,9 @@ footer a { text-decoration:none; color:var(--text); }
     <div class="body"><div class="media three">
       <img src="images/meteor-2026-11-21-ir.jpg" style="object-position:12% 50%" alt="Infrared satellite image of a spiral storm off the Pacific Northwest coast, decoded from a Meteor-M2 3 pass">
       <img src="images/satdump-viewer.jpg" alt="SatDump screenshot showing SNR and waterfall">
-      <img src="images/antenna-setup.jpg" alt="V-dipole antenna setup">
+      <img src="images/antenna-top.jpg" alt="V-dipole antenna from above, with two rods in a blue 3D-printed hub on a tripod">
     </div>
-    <p class="cap">Infrared image of a storm off the Pacific Northwest, from a Meteor-M2 3 pass on Nov 21, 2026, received and decoded with my station.</p><p>A ground station for weather satellites: an RTL-SDR V3 and a V-dipole antenna on a mount I designed and printed. Meteor-M satellites transmit images at 137.9 MHz as they pass overhead, and SatDump turns the recording into pictures like this one, taken from about 830 km up.</p><p>Catching a pass means knowing exactly when the satellite will be overhead, so I wrote a predictor that works that out from orbital data, along with the Doppler shift and expected signal strength. It runs as a live web app, and a GitHub Action updates the orbital data every night.</p></div>
+    <p class="cap">Infrared image of a storm off the Pacific Northwest, from a Meteor-M2 3 pass on Nov 21, 2026, received and decoded with my station.</p><p>A ground station for weather satellites: an RTL-SDR V3 and a V-dipole antenna on a mount I designed and printed. Meteor-M satellites transmit images at 137.9 MHz as they pass overhead, and SatDump turns the recording into pictures like this one, taken from about 830 km up.</p><p>Catching a pass means knowing exactly when the satellite will be overhead, so I wrote a predictor that works that out from orbital data, along with the Doppler shift and expected signal strength. It runs as a live web app, and a GitHub Action updates the orbital data every night.</p><p>When reception got worse, I tested the antenna in the field and moved each joint in turn until I traced the fault to a bad solder connection inside it.</p></div>
   </section><section class="proj" id="line-robot">
     <aside class="spec"><div class="n">02</div><h2>Autonomous Line-Following Robot</h2><div class="k">IGEN 230 · Individual · Sept – Oct 2026</div><dl><div><dt>Competition courses</dt><dd>4 / 4</dd></div><div><dt>Lost-line recovery</dt><dd>~0.2 s</dd></div><div><dt>Built</dt><dd>Solo</dd></div></dl></aside>
     <div class="body"><figure class="media one"><video src="videos/line-robot-course1.mp4" poster="images/line-robot-poster.jpg" width="960" height="900" autoplay muted loop playsinline preload="metadata" aria-label="The robot following a curved black line on course 1"></video></figure><p class="cap">Course 1.</p><p>My first IGEN 230 project, built on my own: an ESP32 robot that follows a line using QRD1114 reflectance sensors. Most of the tuning went into the steering loop, so it could handle gaps in the line and 90° corners.</p><p>Next up: an ultrasonic sensor to find a target at the end of the line, and an arm to strike it.</p></div>
