@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nick Beattie | Engineering projects</title>
 <meta name="description" content="Engineering projects by Nick Beattie, Integrated Engineering student at UBC.">
+<meta property="og:title" content="Nick Beattie | Engineering projects">
+<meta property="og:description" content="Engineering projects by Nick Beattie, Integrated Engineering student at UBC.">
+<meta property="og:image" content="https://nickbeattie.ca/images/share-preview.jpg">
+<meta property="og:url" content="https://nickbeattie.ca/">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face { font-family:'Inter'; src:url('fonts/inter-latin-400-normal.woff2') format('woff2'); font-weight:400; font-display:swap; }
 @font-face { font-family:'Inter'; src:url('fonts/inter-latin-500-normal.woff2') format('woff2'); font-weight:500; font-display:swap; }
@@ -83,6 +88,7 @@ dt { color:var(--muted); } dd { margin:0; font-weight:600; font-variant-numeric:
 .body p { margin:0 0 14px; font-size:17px; line-height:1.65; max-width:680px; }
 .media { display:grid; gap:10px; margin:0 0 18px; } .media > * { min-width:0; }
 .media.three { grid-template-columns:minmax(0,2fr) minmax(0,1fr); grid-template-rows:minmax(0,1fr) minmax(0,1fr); aspect-ratio:16/10; }
+.media.three video { width:100%; height:100%; max-width:none; object-fit:cover; border-radius:10px; background:var(--panel); cursor:zoom-in; }
 .media.three img { width:100%; height:100%; object-fit:cover; border-radius:10px; background:var(--panel); cursor:zoom-in; }
 .media.three > :first-child { grid-row:span 2; }
 .media.two { grid-template-columns:minmax(0,2fr) minmax(0,1fr); aspect-ratio:2/1; } .media.two img { width:100%; height:100%; min-height:0; object-fit:cover; border-radius:10px; cursor:zoom-in; }
@@ -120,7 +126,7 @@ footer a { text-decoration:none; color:var(--text); }
 <div class="shell">
   <nav>
     <a class="brand" href="#">Nick Beattie <span class="tag">University of British Columbia</span></a>
-    <div class="navlinks"><a href="#work">Work</a><a href="https://pass-predictor.streamlit.app">Live App</a><a href="#about">About</a></div>
+    
     <div class="navright">
       <a class="icon" href="https://www.linkedin.com/in/nickbeattie20/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.75Z"/></svg></a>
       <a class="icon" href="mailto:nickbeattie20@gmail.com" aria-label="Email"><svg class="stroke" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg></a>
@@ -142,47 +148,55 @@ footer a { text-decoration:none; color:var(--text); }
   </section>
 
   <section class="cards" id="work">
-    <a class="card" href="#ground-station">
+    <a class="card" href="#servo-stand">
+      <div class="panel"><img src="images/servo-stand-angle.jpg" alt=""></div>
+      <div class="meta"><div><h3>Servo Torque Test Stand</h3><p>Load cell rig that found an SG90 below its published torque.</p></div><div class="when">Dec 2026</div></div>
+    </a><a class="card" href="#ground-station">
       <div class="panel"><img src="images/ground-station-testing.jpg" alt=""></div>
       <div class="meta"><div><h3>Satellite Ground Station &amp; Pass Predictor</h3><p>Receiving and decoding live weather satellite images.</p></div><div class="when">Ongoing</div></div>
     </a><a class="card" href="#line-robot">
-      <div class="panel"><span class="num">02</span><div class="big"><b>4 / 4</b><span>competition courses</span></div></div>
+      <div class="panel"><img src="images/line-robot-card.jpg" alt="" style="object-position:50% 55%"></div>
       <div class="meta"><div><h3>Autonomous Line-Following Robot</h3><p>ESP32 robot that tracks a line through gaps and 90° corners.</p></div><div class="when">Oct 2026</div></div>
     </a><a class="card" href="#claw">
       <div class="panel"><img src="images/claw-card.jpg" alt="" style="object-position:50% 20%"></div>
-      <div class="meta"><div><h3>Autonomous Grabbing Claw</h3><p>Claw that senses the ground, grabs on its own, and releases at the drop zone.</p></div><div class="when">Feb 2026</div></div>
+      <div class="meta"><div><h3>Sensor-Guided Retrieval Claw</h3><p>Claw that senses the ground, grabs on its own, and releases at the drop zone.</p></div><div class="when">Feb 2026</div></div>
     </a><a class="card" href="#attitude">
-      <div class="panel"><span class="num">04</span><div class="big"><b>1.5 s</b><span>settling time, down from 7.8 s</span></div></div>
+      <div class="panel"><img src="images/adcs-card.jpg" alt=""></div>
       <div class="meta"><div><h3>Single-Axis Attitude Control Simulation</h3><p>PID control and sensor fusion for a satellite&#x27;s orientation.</p></div><div class="when">Aug 2026</div></div>
     </a><a class="card" href="#ev-brakes">
       <div class="panel"><img src="images/electric-vehicle-build.png" alt=""></div>
       <div class="meta"><div><h3>Electric Vehicle Braking System</h3><p>Brakes for a 20-student competition EV.</p></div><div class="when">Jun 2024</div></div>
-    </a><div class="card"><div class="panel"><div class="next">Up next</div></div>
-      <div class="meta"><div><h3>Modular Payload Drone</h3><p>IGEN 230 team concept: one drone, swappable modules.</p></div><div class="when">In progress</div></div>
-    </div>
+    </a>
   </section>
 
   <section class="details">
-    <section class="proj" id="ground-station">
-    <aside class="spec"><div class="n">01</div><h2>Satellite Ground Station &amp; Pass Predictor</h2><div class="k">Personal project · Jul 2026 – present</div><dl><div><dt>Peak SNR</dt><dd>14.8 dB</dd></div><div><dt>Downlink</dt><dd>137.9 MHz</dd></div><div><dt>Predicted Doppler</dt><dd>±3.1 kHz</dd></div></dl><div class="lk"><a href="https://pass-predictor.streamlit.app">Live pass predictor ↗</a><a href="https://github.com/nickbeattie20/pass-predictor">Code ↗</a></div></aside>
+    <section class="proj" id="servo-stand">
+    <aside class="spec"><div class="n">01</div><h2>Servo Torque Test Stand</h2><div class="k">Personal project · Dec 2026</div><dl><div><dt>Stall torque, 4.8 V</dt><dd>1.15 ± 0.01 kgf·cm</dd></div><div><dt>Published range</dt><dd>1.2 – 1.8 kgf·cm</dd></div><div><dt>Calibration, 0–2.5 kg</dt><dd>±0.5 g</dd></div><div><dt>Runs logged</dt><dd>30</dd></div></dl></aside>
+    <div class="body"><div class="media three">
+      <img src="images/servo-stand-top.jpg" alt="Servo test stand from above: SG90 in a black 3D-printed bracket, bar load cell on a wooden block, HX711 board and ESP32 on a breadboard">
+      <img src="images/servo-stand-angle.jpg" alt="Angled view of the test stand with the servo horn resting on the load cell">
+      <video src="videos/servo-stand-contact.mp4" poster="images/servo-stand-poster.jpg" width="800" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Servo horn repeatedly pressing the domed contact on the load cell"></video>
+    </div><p>The striker arm for my line-following robot will run on an SG90 hobby servo, and published torque specs for it range from 1.2 to 1.8 kgf·cm, so I built a stand to measure one. A bracket I designed in Fusion 360 and 3D printed holds the servo so its horn presses a domed contact on a 5 kg bar load cell. An ESP32 reads the cell through an HX711 and sweeps the servo into the contact, and a Python logger saves each run to CSV.</p><p>Before testing, I calibrated the stand with reference masses up to 2.5 kg and measured the lever radius with calipers. Over 30 logged runs on three servos, the healthy unit stalled at 1.15 ± 0.01 kgf·cm on a 4.8 V supply, below the published range. It rose to about 1.4 kgf·cm at 5.4 V, then levelled off. The other two units only reached about 30% of that.</p><p>Along the way I tracked down the lever radius shifting between servo swaps, a false force reading from multimeter leads resting on the load cell, and stick-slip steps in the plastic gears above 4.8 V.</p></div>
+  </section><section class="proj" id="ground-station">
+    <aside class="spec"><div class="n">02</div><h2>Satellite Ground Station &amp; Pass Predictor</h2><div class="k">Personal project · Jul 2026 – present</div><dl><div><dt>Peak SNR</dt><dd>9.5 → 14.8 dB</dd></div><div><dt>Downlink</dt><dd>137.9 MHz</dd></div><div><dt>Predicted Doppler</dt><dd>±3.1 kHz</dd></div></dl><div class="lk"><a href="https://pass-predictor.streamlit.app">Live pass predictor ↗</a><a href="https://github.com/nickbeattie20/pass-predictor">Code ↗</a></div></aside>
     <div class="body"><div class="media three">
       <img src="images/meteor-2026-11-21-ir.jpg" style="object-position:12% 50%" alt="Infrared satellite image of a spiral storm off the Pacific Northwest coast, decoded from a Meteor-M2 3 pass">
       <img src="images/satdump-viewer.jpg" alt="SatDump screenshot showing SNR and waterfall">
       <img src="images/antenna-top.jpg" alt="V-dipole antenna from above, with two rods in a blue 3D-printed hub on a tripod">
     </div>
-    <p class="cap">Infrared image of a storm off the Pacific Northwest, from a Meteor-M2 3 pass on Nov 21, 2026, received and decoded with my station.</p><p>A ground station for weather satellites: an RTL-SDR V3 and a V-dipole antenna on a mount I designed and printed. Meteor-M satellites transmit images at 137.9 MHz as they pass overhead, and SatDump turns the recording into pictures like this one, taken from about 830 km up.</p><p>Catching a pass means knowing exactly when the satellite will be overhead, so I wrote a predictor that works that out from orbital data, along with the Doppler shift and expected signal strength. It runs as a live web app, and a GitHub Action updates the orbital data every night.</p><p>When reception got worse, I tested the antenna in the field and moved each joint in turn until I traced the fault to a bad solder connection inside it.</p></div>
+    <p class="cap">Infrared image of a storm off the Pacific Northwest, from a Meteor-M2 3 pass on Nov 21, 2026, received and decoded with my station.</p><p>A ground station for weather satellites: an RTL-SDR V3 and a V-dipole antenna on a mount I designed and printed. Meteor-M satellites transmit images at 137.9 MHz as they pass overhead, and SatDump turns the recording into pictures like this one, taken from about 830 km up.</p><p>Catching a pass means knowing exactly when the satellite will be overhead, so I wrote a predictor that works that out from orbital data, along with the Doppler shift and expected signal strength. It runs as a live web app, and a GitHub Action updates the orbital data every night.</p><p>When reception got worse, I tested the antenna in the field and moved each joint in turn until I traced the fault to a bad solder connection inside it. Separately, lowering the antenna to clear a ground-reflection null raised peak SNR from about 9.5 to 14.8 dB.</p></div>
   </section><section class="proj" id="line-robot">
-    <aside class="spec"><div class="n">02</div><h2>Autonomous Line-Following Robot</h2><div class="k">IGEN 230 · Individual · Sept – Oct 2026</div><dl><div><dt>Competition courses</dt><dd>4 / 4</dd></div><div><dt>Lost-line recovery</dt><dd>~0.2 s</dd></div><div><dt>Built</dt><dd>Solo</dd></div></dl></aside>
-    <div class="body"><figure class="media one"><video src="videos/line-robot-course1.mp4" poster="images/line-robot-poster.jpg" width="960" height="900" autoplay muted loop playsinline preload="metadata" aria-label="The robot following a curved black line on course 1"></video></figure><p class="cap">Course 1.</p><p>My first IGEN 230 project, built on my own: an ESP32 robot that follows a line using QRD1114 reflectance sensors. Most of the tuning went into the steering loop, so it could handle gaps in the line and 90° corners.</p><p>Next up: an ultrasonic sensor to find a target at the end of the line, and an arm to strike it.</p></div>
+    <aside class="spec"><div class="n">03</div><h2>Autonomous Line-Following Robot</h2><div class="k">IGEN 230 · Individual · Sept – Oct 2026</div><dl><div><dt>Competition courses</dt><dd>4 / 4</dd></div><div><dt>Lost-line recovery</dt><dd>~0.2 s</dd></div><div><dt>Lap time vs class average</dt><dd>35% faster</dd></div></dl></aside>
+    <div class="body"><figure class="media one"><video src="videos/line-robot-course1.mp4" poster="images/line-robot-poster.jpg" width="960" height="900" autoplay muted loop playsinline preload="metadata" aria-label="The robot following a curved black line on course 1"></video></figure><p class="cap">Course 1.</p><p>My first IGEN 230 project, done individually: I programmed an ESP32 to follow a line with QRD1114 reflectance sensors, on a chassis supplied by the course. Most of the tuning went into the steering loop, so it could handle gaps in the line and 90° corners.</p><p>Next up: an ultrasonic sensor to find a target at the end of the line, and an arm to strike it.</p></div>
   </section><section class="proj" id="claw">
-    <aside class="spec"><div class="n">03</div><h2>Autonomous Grabbing Claw</h2><div class="k">APSC 101 · Team of 5 · Sept 2025 – Feb 2026</div><dl><div><dt>Objects picked up</dt><dd>13 / 16</dd></div><div><dt>Final challenge</dt><dd>Top 3 of 25+</dd></div><div><dt>Team</dt><dd>5</dd></div></dl></aside>
+    <aside class="spec"><div class="n">04</div><h2>Sensor-Guided Retrieval Claw</h2><div class="k">APSC 101 · Team of 5 · Sept 2025 – Feb 2026</div><dl><div><dt>Objects picked up</dt><dd>13 / 16</dd></div><div><dt>Final challenge</dt><dd>Top 3 of 25+</dd></div><div><dt>Team</dt><dd>5</dd></div></dl></aside>
     <div class="body"><div class="media pair"><video src="videos/claw-demo.mp4" poster="images/claw-poster.jpg" width="720" height="900" autoplay muted loop playsinline preload="metadata" aria-label="The claw being lowered onto objects on a table, picking them up and releasing them"></video><img src="images/claw-drawing.png" alt="Dimensioned drawing of the full claw assembly"></div><p class="cap">Right: full assembly drawing, drawn by teammates.</p><p>First-year design challenge, in a team of five. You lower the claw by hand; once the ultrasonic sensor reads that it&#x27;s close enough to the ground, a servo closes it on its own, and it only lets go at the drop zone.</p><p>I wrote most of the Arduino code and laid out the electronics and sensors.</p></div>
   </section><section class="proj" id="attitude">
-    <aside class="spec"><div class="n">04</div><h2>Single-Axis Attitude Control Simulation</h2><div class="k">Personal project · Jul – Aug 2026</div><dl><div><dt>Settling time</dt><dd>7.8 → 1.5 s</dd></div><div><dt>Overshoot</dt><dd>36 → 3%</dd></div><div><dt>Estimate error</dt><dd>−87%</dd></div></dl></aside>
+    <aside class="spec"><div class="n">05</div><h2>Single-Axis Attitude Control Simulation</h2><div class="k">Personal project · Jul – Aug 2026</div><dl><div><dt>Settling time</dt><dd>7.8 → 1.5 s</dd></div><div><dt>Overshoot</dt><dd>36 → 3%</dd></div><div><dt>Estimate error</dt><dd>−87%</dd></div></dl></aside>
     <div class="body"><figure class="media one"><img src="images/adcs-response.jpg" alt="Plots of true, measured and filtered angle, control error, and filter estimate error over time"></figure><p>A single-axis model of how a satellite holds its orientation: a PID controller, a noisy simulated sensor, and a complementary filter to clean up the measurement. The first set of gains overshot badly, so I retuned them for critical damping (ζ = 1).</p></div>
   </section><section class="proj" id="ev-brakes">
-    <aside class="spec"><div class="n">05</div><h2>Electric Vehicle Braking System</h2><div class="k">UW EV Challenge · High school team · Jan – Jun 2024</div><dl><div><dt>Finish</dt><dd>Top 10 of 20</dd></div><div><dt>Mechanical failures</dt><dd>0</dd></div><div><dt>Team</dt><dd>20</dd></div></dl></aside>
-    <div class="body"><div class="media two"><img src="images/electric-vehicle-build.png" alt="The finished electric vehicle, number 225, driving on a wet road"><img src="images/electric-vehicle-build-frame.png" alt="The vehicle frame and wheels on a workbench during the build"></div><p>A high school team build for the University of Waterloo EV Challenge. I was responsible for the brakes, which I worked out through testing and iteration rather than CAD.</p></div>
+    <aside class="spec"><div class="n">06</div><h2>Electric Vehicle Braking System</h2><div class="k">UW EV Challenge · High school team · Jan – Jun 2024</div><dl><div><dt>Finish</dt><dd>Top 10 of 20</dd></div><div><dt>Mechanical failures</dt><dd>0</dd></div><div><dt>Team</dt><dd>20</dd></div></dl></aside>
+    <div class="body"><div class="media two"><img src="images/electric-vehicle-build.png" alt="The finished electric vehicle, number 225, driving on a wet road"><img src="images/electric-vehicle-build-frame.png" alt="The vehicle frame and wheels on a workbench during the build"></div><p>A high school team build for the University of Waterloo EV Challenge. I installed the hydraulic disc brakes and adjusted them through repeated test runs until they stopped the car reliably. The brake levers were mounted on the steering wheel, and the car reached 35 km/h.</p></div>
   </section>
   </section>
 
